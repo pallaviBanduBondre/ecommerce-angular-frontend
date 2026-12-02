@@ -1,0 +1,106 @@
+
+<div class="container-fluid login-page d-flex align-items-center justify-content-center">
+
+  <div class="card border-0 shadow-lg login-card">
+
+    <div class="card-body p-4 p-md-5">
+
+      <div class="text-center mb-4">
+        <h2 class="fw-bold text-primary">Welcome Back!</h2>
+        <p class="text-muted">
+          Sign in to your shopping account
+        </p>
+      </div>
+
+      <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label fw-semibold">
+            Email Address
+          </label>
+
+          <input
+            id="email"
+            type="email"
+            class="form-control form-control-lg"
+            formControlName="email"
+            placeholder="Enter your email"
+            [class.is-invalid]="
+              loginForm.controls['email'].touched &&
+              loginForm.controls['email'].invalid
+            "
+          />
+
+          <div class="invalid-feedback">
+            Please enter a valid email address.
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+          <label for="password" class="form-label fw-semibold">
+            Password
+          </label>
+
+          <input
+            id="password"
+            type="password"
+            class="form-control form-control-lg"
+            formControlName="password"
+            placeholder="Enter your password"
+            [class.is-invalid]="
+              loginForm.controls['password'].touched &&
+              loginForm.controls['password'].invalid
+            "
+          />
+
+          <div class="invalid-feedback">
+            Password is required.
+          </div>
+        </div>
+
+        <!-- Error message -->
+        <div
+          *ngIf="errorMessage"
+          class="alert alert-danger"
+          role="alert">
+          {{ errorMessage }}
+        </div>
+
+        <!-- Success message -->
+        <div
+          *ngIf="successMessage"
+          class="alert alert-success"
+          role="status">
+          {{ successMessage }}
+        </div>
+
+        <!-- Login button -->
+        <div class="d-grid mt-4">
+          <button
+            type="submit"
+            class="btn btn-primary btn-lg"
+            [disabled]="loginForm.invalid || loading">
+
+            <span
+              *ngIf="loading"
+              class="spinner-border spinner-border-sm me-2"
+              aria-hidden="true">
+            </span>
+
+            {{ loading ? 'Logging in...' : 'Login' }}
+
+          </button>
+        </div>
+
+      </form>
+
+      <p class="text-center text-muted mt-4 mb-0">
+        New to our store?
+        <span class="text-primary">Registration coming soon</span>
+      </p>
+
+    </div>
+  </div>
+</div>

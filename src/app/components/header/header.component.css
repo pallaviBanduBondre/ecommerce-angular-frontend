@@ -1,0 +1,144 @@
+
+/* Sticky header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  width: 100%;
+}
+
+/* Main navbar */
+.main-navbar {
+  background-color: #131921;
+  padding: 12px 0;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 24px;
+}
+
+/* Brand */
+.navbar-brand {
+  color: white;
+  font-size: 23px;
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  flex: 1;
+  max-width: 900px;
+  min-width: 0;
+}
+
+.search-box input {
+  border: none;
+  border-radius: 5px 0 0 5px;
+  min-width: 0;
+}
+
+.search-box button {
+  border-radius: 0 5px 5px 0;
+  font-weight: 600;
+}
+
+/* Account / Orders / Cart */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-left: auto;
+}
+
+.header-link {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-link small {
+  font-size: 11px;
+}
+
+.header-link strong {
+  font-size: 13px;
+}
+
+.header-link:hover {
+  color: #ffcc33;
+}
+
+.cart-section {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Secondary navbar */
+.category-navbar {
+  background-color: #232f3e;
+  padding: 10px 0;
+}
+
+.category-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+.category-links::-webkit-scrollbar {
+  display: none;
+}
+
+.category-links a,
+.category-links span {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.category-links a:hover {
+  color: #ffcc33;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+
+  .header-content {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .navbar-brand {
+    font-size: 19px;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .header-link small {
+    display: none;
+  }
+
+  .search-box {
+    order: 3;
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .category-links {
+    gap: 18px;
+  }
+}
