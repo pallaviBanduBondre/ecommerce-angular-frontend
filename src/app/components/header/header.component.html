@@ -1,0 +1,72 @@
+<header class="site-header">
+<!-- First Row -->
+  <nav class="navbar navbar-dark main-navbar">
+
+    <div class="container-fluid px-3">
+
+      <div class="header-content">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold"
+           routerLink="/products">
+          🛍️ ShopSphere
+        </a>
+
+        <!-- Search -->
+        <div class="search-box">
+
+          <input
+            type="search"
+            class="form-control"
+            placeholder="Search products..."
+            aria-label="Search products">
+
+          <button
+            type="button"
+            class="btn btn-warning"
+            disabled>
+            Search
+          </button>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="header-actions">
+
+          <a routerLink="/login"
+             class="header-link">
+            <small>Hello, Sign in</small>
+            <strong>Account</strong>
+          </a>
+
+          <span class="header-link">
+            <small>Returns</small>
+            <strong>Orders</strong>
+          </span>
+
+          <span class="cart-section">
+            🛒 Cart
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </nav>
+    <!-- Second Row -->
+    <nav class="category-navbar" aria-label="Shopping categories">
+        <div class="container-fluid px-3">
+            <div class="category-links">
+                <a routerLink="/products">☰ All</a>
+                <a routerLink="/products">Products</a>
+                <span>Electronics</span>
+                <span>Fashion</span>
+                <span>Home & Kitchen</span>
+                <span>Deals</span>
+            </div>
+        </div>
+    </nav>
+
+</header>
